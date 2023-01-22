@@ -19,7 +19,7 @@ If you have to do this, go to WolfRPG/Objects and find the JSON file for the obj
 }
 ```
 
-Here we can see two references to "Code.ExampleComponent", which is the Namespace.Class for the component's type. Changing the name for this component is as simple as changing it in the JSON file.
+Here we can see two references to "Code.ExampleComponent", which is the Namespace.Class for the component's type. Changing the name for this component is as simple as changing these two values and saving the JSON file.
 You can also delete the component by deleting every line from "Code.ExampleComponent, Assembly-Csharp (etc)" to its closing bracket. The file with the component deleted should look like this.
 ```js
 {
