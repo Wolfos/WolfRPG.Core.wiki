@@ -13,7 +13,8 @@ public class BasicComponent : IRPGComponent
 {
     public string MyString { get; set; }
     public int MyInt { get; set; }
-}```
+}
+```
 ![image](https://user-images.githubusercontent.com/695652/213913686-621ddd1e-3847-4702-92ef-40baa5b4f278.png)
 
 ## Unity types
@@ -39,5 +40,6 @@ public class UnityAssets : IRPGComponent
 	
     [AssetReference(typeof(GameObject))]
     public AssetReference MyPrefab { get; set; }
-}`
+}
+```
 ![image](https://user-images.githubusercontent.com/695652/213914054-57c29a43-c193-46b6-97be-a7b4c3c167c3.png)
