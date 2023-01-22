@@ -1,4 +1,4 @@
-When you rename or delete a component class, WolfRPG will be unable to load any objects referencing that object.
+When you rename or delete a component class, WolfRPG will be unable to load any objects referencing that component.
 If you have to do this, go to WolfRPG/Objects and find the JSON file for the object that failed to load. It should look something like this:
 ```js
 {
