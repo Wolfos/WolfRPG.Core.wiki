@@ -1,4 +1,4 @@
-# Creating the object
+## Creating the object
 The following example goes over how to load data from objects and use it in code.
 
 Firstly, we create a component using a basic code sample from the Components page.
@@ -16,6 +16,7 @@ public class ExampleComponent: IRPGComponent
 We now add this component, and our data to an object and press **Save**
 ![image](https://user-images.githubusercontent.com/695652/213914998-acf03bc5-2515-4585-8e50-caaa8e045a69.png)
 
+## Referencing RPGObjects from a Monobehaviour
 In a MonoBehaviour add code as follows
 ```cs
 public class TestMonoBehaviour: MonoBehaviour
@@ -51,7 +52,7 @@ public class TestMonoBehaviour: MonoBehaviour
 	}
 }
 ```
-
+## Assigning RPGObject references in the inspector
 Add our new MonoBehaviour to an object and go back to the Database Editor. 
 Click the "Object Reference ID" to copy it to the clipboard and paste it into the "Character Reference" field on our new Unity component.
 If it works correctly, it will state the object name next to the reference field.
