@@ -17,5 +17,5 @@ In the Unity inspector, a string is required to reference the object.
 
 ![image](https://user-images.githubusercontent.com/695652/213915445-171df54c-bb68-4b56-9121-e9c4876c58e3.png)
 
-In here you can enter the Object Reference ID from the database editor:
+This should be equal to the Object Reference ID that can be found for each object in the database editor:
 ![image](https://user-images.githubusercontent.com/695652/213915458-43f533bf-fe3b-47be-872f-a6f9f13400fa.png)
