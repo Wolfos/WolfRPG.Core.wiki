@@ -58,4 +58,5 @@ If it works correctly, it will state the object name next to the reference field
 ![image](https://user-images.githubusercontent.com/695652/213915050-9dc20512-1513-4dc2-bae7-72ae49b61d39.png)
 
 Now press Play and watch as our sprite is rendered!
+
 ![image](https://user-images.githubusercontent.com/695652/213915086-4db54b11-8d7d-4336-bbbe-289476b97617.png)
