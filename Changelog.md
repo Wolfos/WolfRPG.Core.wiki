@@ -8,3 +8,6 @@
 - Remove unused dependency
 ## 1.0.4
 - Add documentation URL to the manifest
+## 1.0.5
+- Remove test component
+- Display an error message in the log when an object fails to load, but resume loading
