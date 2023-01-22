@@ -6,3 +6,5 @@
 ## 1.0.3
 - Add a changelog URL to the manifest
 - Remove unused dependency
+## 1.0.4
+- Add documentation URL to the manifest
