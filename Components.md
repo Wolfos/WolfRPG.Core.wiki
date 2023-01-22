@@ -8,29 +8,31 @@ After creating a class (and compiling, make sure the project compiles!), WolfRPG
 
 # Examples
 ## Basic components
-`public class BasicComponent : IRPGComponent
+```cs
+public class BasicComponent : IRPGComponent
 {
     public string MyString { get; set; }
     public int MyInt { get; set; }
-}`
+}```
 ![image](https://user-images.githubusercontent.com/695652/213913686-621ddd1e-3847-4702-92ef-40baa5b4f278.png)
 
 ## Unity types
 WolfRPG supports all types that can be serialized in the Unity inspector
 
-`
+```cs
 public class CharacterProgression : IRPGComponent
 {
     public int BaseLevel { get; set; }
     public AnimationCurve XPCurve { get; set; }
 }
-`
+```
 ![image](https://user-images.githubusercontent.com/695652/213913875-010c0471-bcde-4d4f-bce9-62bc562a3392.png)
 
 ## Referencing Unity assets
 The AssetReference type and AssetReferenceAttribute are used to reference assets in WolfRPG. These assets must be marked as Addressable in order to be included.
 
-`public class UnityAssets : IRPGComponent
+```cs
+public class UnityAssets : IRPGComponent
 {
     [AssetReference(typeof(Sprite))]
     public AssetReference MySprite { get; set; }
