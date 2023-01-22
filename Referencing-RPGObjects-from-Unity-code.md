@@ -13,7 +13,7 @@ GetComponent can then be used to retrieve individual components
 ExampleComponent component = character.GetComponent<ExampleComponent>();
 ```
 
-Inside the inspector, a string is required to reference the object.
+In the Unity inspector, a string is required to reference the object.
 
 ![image](https://user-images.githubusercontent.com/695652/213915445-171df54c-bb68-4b56-9121-e9c4876c58e3.png)
 
