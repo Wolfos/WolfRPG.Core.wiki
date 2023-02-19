@@ -1,3 +1,7 @@
+# 1.1.x
+## 1.1.0
+- Add support for saving game data
+
 # 1.0.x
 ## 1.0.1
 - Fix an exception being thrown upon package import about a missing stylesheet
