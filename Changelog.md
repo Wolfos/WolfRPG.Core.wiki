@@ -1,3 +1,11 @@
+# 1.2.x
+## 1.2.0
+- Add initial support for localization
+
+
+
+***
+
 # 1.1.x
 ## 1.1.0
 - Add support for saving game data
