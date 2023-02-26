@@ -1,5 +1,6 @@
 ## Setup
 In order to setup the localization system, make sure Addressables is enabled. Refer to the [Installation](https://github.com/Wolfos/WolfRPG.Core/wiki/Installation) page for instructions on how to do this.
+
 In the menu bar, go to WolfRPG > Create Localization File. 
 It should now be setup correctly.
 
