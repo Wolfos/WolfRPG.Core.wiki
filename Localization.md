@@ -39,3 +39,48 @@ Retrieving localized text in a specific language:
 ```csharp
 string localizedTextInDutch = _testString.Get(SystemLanguage.Dutch);
 ```
+
+## Supported languages
+WolfRPG supports every language included in Unity's [SystemLanguage](https://docs.unity3d.com/ScriptReference/SystemLanguage.html) enum.
+* Afrikaans
+* Arabic
+* Basque
+* Belarusian
+* Bulgarian
+* Catalan
+* Chinese
+* Czech
+* Danish
+* Dutch
+* English
+* Estonian
+* Faroese
+* Finnish
+* French
+* German
+* Greek
+* Hebrew
+* Hungarian
+* Icelandic
+* Indonesian
+* Italian
+* Japanese
+* Korean
+* Latvian
+* Lithuanian
+* Norwegian
+* Polish
+* Portuguese
+* Romanian
+* Russian
+* Serbo-Croatian (as SerboCroatian)
+* Slovak
+* Slovenian
+* Spanish
+* Swedish
+* Thai
+* Turkish
+* Ukrainian
+* Vietnamese
+* ChineseSimplified
+* ChineseTraditional
