@@ -1,6 +1,14 @@
 # 1.2.x
 ## 1.2.0
 - Add initial support for localization
+## 1.2.1
+Fixes:
+- Localization: Added a default language as a fallback, if system language is not available
+- Localization: Fixed a bug where the localization file could not be created if WolfRPG was not setup previously
+- Localization: Fixed an issue where LocalizedString wasn't marked Serializable
+Features:
+- Localization: Add custom PropertyDrawer to show LocalizedString in the Inspector
+- Localization: Add support for LocalizedString in the WolfRPG editor
 
 
 
