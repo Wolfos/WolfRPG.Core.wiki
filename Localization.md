@@ -11,6 +11,8 @@ All texts have an identifier in the first column. Use this to reference the loca
 
 ![image](https://user-images.githubusercontent.com/695652/221410097-5857def6-03fa-4d2e-b67f-822607d27063.png)
 
+Out of the box, WolfRPG supports every language included in Unity's [SystemLanguage](https://docs.unity3d.com/ScriptReference/SystemLanguage.html) enum.
+
 
 ## Code samples
 WolfRPG component:
