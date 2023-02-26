@@ -8,6 +8,7 @@ The text is stored under your project's Assets/WolfRPG in the file Localization.
 The properties are separated by the ; character so make sure not to use that in text.
 
 All texts have an identifier in the first column. Use this to reference the localized string in the WolfRPG editor or Unity inspector.
+
 ![image](https://user-images.githubusercontent.com/695652/221410097-5857def6-03fa-4d2e-b67f-822607d27063.png)
 
 
