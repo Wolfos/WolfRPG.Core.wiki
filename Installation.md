@@ -6,7 +6,7 @@ https://github.com/Wolfos/WolfRPG.Core.git
 
 # Setting up addressables
 WolfRPG relies on the Unity addressables system for loading data. We need to setup Addressables for our project in order to use it.
-Go to Window > Asset Management > Addressables > Groupw, and press the big "Create Addressables Settings" button.
+Go to Window > Asset Management > Addressables > Groups, and press the big "Create Addressables Settings" button.
 
 For more information about Addressables see the [Addressables documentation](https://docs.unity3d.com/Packages/com.unity.addressables@1.16/manual/index.html), and the [Getting Started With Addressables tutorial](https://learn.unity.com/project/getting-started-with-addressables).
 
