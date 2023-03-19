@@ -11,7 +11,6 @@ Features:
 - Localization: Add custom PropertyDrawer to show LocalizedString in the Inspector
 - Localization: Add support for LocalizedString in the WolfRPG editor
 ## 1.2.2
-Fixes:
 - Release addressable operations after loading is done. This does not release the asset if that is still referenced somewhere
 ## 1.2.3
 - Fix a bug that made it possible to create two objects with the same name.
