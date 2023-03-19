@@ -7,6 +7,7 @@ Fixes:
 - Localization: Fixed a bug where the localization file could not be created if WolfRPG was not setup previously
 - Localization: Fixed an issue where LocalizedString wasn't marked Serializable
 - Localization: Fixed an issue with line breaks on Windows systems
+
 Features:
 - Localization: Add custom PropertyDrawer to show LocalizedString in the Inspector
 - Localization: Add support for LocalizedString in the WolfRPG editor
