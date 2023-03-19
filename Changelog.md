@@ -17,6 +17,8 @@ Features:
 - Fix a bug that made it possible to create two objects with the same name.
 - Fix a bug where deleting an object with an unsaved name change would not delete the file
 - Deselect object if it was deleted
+## 1.2.4
+- Add support for booleans in components
 
 ***
 
