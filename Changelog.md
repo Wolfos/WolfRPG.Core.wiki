@@ -1,3 +1,8 @@
+# 1.3.x
+## 1.3.0
+- Add support for arrays
+- Add support for complex types
+
 # 1.2.x
 ## 1.2.0
 - Add initial support for localization
