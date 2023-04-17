@@ -2,6 +2,8 @@
 ## 1.3.0
 - Add support for arrays
 - Add support for complex types
+## 1.3.1
+- Add an undo button
 
 # 1.2.x
 ## 1.2.0
