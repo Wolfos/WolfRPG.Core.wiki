@@ -4,6 +4,8 @@
 - Add support for complex types
 ## 1.3.1
 - Add an undo button
+## 1.3.1
+- Add a category dropdown for objects, so they can be moved to a different category
 
 # 1.2.x
 ## 1.2.0
