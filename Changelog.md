@@ -1,3 +1,6 @@
+# 1.4.x
+## 1.4.0
+- Add a command console
 # 1.3.x
 ## 1.3.0
 - Add support for arrays
