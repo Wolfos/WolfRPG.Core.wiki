@@ -9,6 +9,9 @@ or
 The only built-in command is echo, which will repeat text back at you
 `echo, hello world`
 
+![image](https://user-images.githubusercontent.com/695652/233836002-d3126833-c9c7-4086-88f6-1dce680c8a6a.png)
+
+
 # Defining new commands
 Commands need to implement the IConsoleCommand interface. A simple example can be found in EchoCommand.cs.
 ```cs
