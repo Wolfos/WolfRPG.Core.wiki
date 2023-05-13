@@ -1,6 +1,11 @@
 # 1.4.x
 ## 1.4.0
 - Add a command console
+#3 1.4.1
+- Properties with JsonIgnore attribute are now hidden in the database editor, because they wouldn't be saved anyway
+- Allow hiding (but still serializing) properties with the HideInInspector attribute
+- Bugfixes for command console
+- Add more properties to status effects, as required by the implementation in WolfRPG.Character
 # 1.3.x
 ## 1.3.0
 - Add support for arrays
