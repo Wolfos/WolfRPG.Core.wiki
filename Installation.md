@@ -11,6 +11,8 @@ Example:
 }
 ```
 
+Note: It is not recommended to add WolfRPG.Core directly from Github. WolfRPG is a gameplay framework and in order to keep things simple, most modules are not intended to be a generic solution for every game.
+
 # Setting up addressables
 WolfRPG relies on the Unity addressables system for loading data. We need to setup Addressables for our project in order to use it.
 Go to Window > Asset Management > Addressables > Groups, and press the big "Create Addressables Settings" button.
