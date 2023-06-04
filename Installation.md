@@ -1,8 +1,15 @@
 # Installing the package
 
-Open the Unity Package Manager (UPM) by going to Window > Package Manager.
-Click the plus icon in the top left of the package manager window, choose "Add package from git URL" and enter the following URL:
-https://github.com/Wolfos/WolfRPG.Core.git
+- Fork the Github project
+- Check out your fork locally in a folder near your Unity project
+- Open your manifest.json and add the relative path to the WolfRPG Core package, and the Newtonsoft for Unity converters.
+Example:
+```
+"dependencies": {
+    "jillejr.newtonsoft.json-for-unity.converters": "https://github.com/jilleJr/Newtonsoft.Json-for-Unity.Converters.git#1.0.0",
+    "nl.eestudio.wolfrpg.core": "file:../../WolfRPG/WolfRPG.Core"
+}
+```
 
 # Setting up addressables
 WolfRPG relies on the Unity addressables system for loading data. We need to setup Addressables for our project in order to use it.
